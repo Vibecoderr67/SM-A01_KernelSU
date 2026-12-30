@@ -58,3 +58,5 @@ jobs:
         with:
           name: manager-arm32
           path: ksu/manager/app/build/outputs/apk/release/*.apk
+
+# manual run: change this line or use Run workflow
